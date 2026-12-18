@@ -20,7 +20,7 @@ AA. Contributors range from developers to people fixing one word.
   pages.
 - **Visual snapshots**: three full-page screenshots compared on Linux in CI; baselines are created
   on first run and committed from the workflow artifact.
-- **Budgets**: the main bundle must stay under 150 KB gzip.
+- **Budgets**: the JavaScript loaded at startup must stay under 160 KB gzip.
 
 ## Alternatives considered
 

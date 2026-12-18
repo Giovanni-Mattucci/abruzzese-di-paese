@@ -61,8 +61,8 @@ link, Open Graph tags and Schema.org JSON-LD (`WebSite` and `DefinedTermSet` on 
 `DefinedTerm` on every entry). It also writes `sitemap.xml`, `robots.txt` and `llms.txt`.
 The browser hydrates the prerendered English markup, or renders fresh when the visitor has
 chosen Italian. AI agents and crawlers that do not run JavaScript get full content, and the
-dataset is advertised at `/data/dictionary.json`. The main bundle is held under 150 KB gzip by
-`build/check-bundle-size.ts`.
+dataset is advertised at `/data/dictionary.json`. The JavaScript the home page loads at startup is
+held under 160 KB gzip by `build/check-bundle-size.ts`.
 
 Set `VITE_SITE_URL` and `VITE_REPO_URL` for a deployment; the workflows derive them from the
 repository.
