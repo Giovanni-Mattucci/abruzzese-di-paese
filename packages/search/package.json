@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@adp/data": "workspace:*",
-    "minisearch": "^7.2.0"
+    "minisearch": "^7.3.0"
   },
   "devDependencies": {
     "@vitest/coverage-v8": "5.1.2",
